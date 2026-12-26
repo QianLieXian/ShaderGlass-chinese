@@ -35,7 +35,7 @@ def save_window(hwnd, filename):
     select = setup(g, "SelectObject", w.HANDLE, w.HDC, w.HANDLE)
     previous = select(memory, bitmap)
     try:
-        assert setup(u, "PrintWindow", w.BOOL, w.HWND, w.HDC, w.UINT)(hwnd, 2)
+        assert setup(u, "PrintWindow", w.BOOL, w.HWND, w.HDC, w.UINT)(hwnd, memory, 2)
         select(memory, previous)
         data = create_string_buffer(width * height * 4)
         info = BitmapInfoHeader(size=sizeof(BitmapInfoHeader), width=width, height=-height, planes=1, bits=32)
