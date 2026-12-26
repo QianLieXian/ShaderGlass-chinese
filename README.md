@@ -5,6 +5,69 @@
 
 在 Windows 桌面和 Wine 上叠加 GPU 着色器效果的覆盖层工具。
 
+## 多语言下载 / Localized Windows builds
+
+**ShaderGlass 1.3.2 Windows x64** · [正式发布：全部语言独立 EXE](https://github.com/QianLieXian/ShaderGlass-chinese/releases/tag/v1.3.2-i18n.1) · [多语言说明及全部实测截图](localization/README.md) · [问题反馈](https://github.com/QianLieXian/ShaderGlass-chinese/issues)
+
+直接下载对应 EXE，无需打补丁或安装环境。简体中文为原汉化版，其余九种语言为测试译稿。不准确的地方欢迎提交 Issues。官方已有英文，请下载[官方 English 版](https://github.com/mausimus/ShaderGlass/releases/tag/v1.3.2)。第三方着色器名称和系统对话框可能仍显示原文。GitHub 可能简化下载文件名，发布页仍显示原语言名称。
+
+Standalone Windows x64 builds in one release. Simplified Chinese is the primary localization; all nine additional community languages are experimental. Official English remains available upstream.
+
+### 简体中文 · CN
+ShaderGlass 1.3.2 简体中文汉化版，Windows x64 独立 EXE。
+
+[Download EXE](https://github.com/QianLieXian/ShaderGlass-chinese/releases/download/v1.3.2-i18n.1/SG-1.3.2-CN-.exe) · [Screenshot](images/shaderglass-1.3.2-cn.png)
+
+### 繁體中文 · TW
+ShaderGlass 繁體中文化，Windows x64 著色器濾鏡與 CRT 顯示效果工具。
+
+[Download EXE](https://github.com/QianLieXian/ShaderGlass-chinese/releases/download/v1.3.2-i18n.1/SG-1.3.2-TW-.exe) · [Screenshot](images/shaderglass-1.3.2-tw.png)
+
+### 日本語 · JP
+ShaderGlass 日本語版：Windows デスクトップ用のシェーダー・CRT フィルター。インストール不要の EXE。
+
+[Download EXE](https://github.com/QianLieXian/ShaderGlass-chinese/releases/download/v1.3.2-i18n.1/SG-1.3.2-JP-.exe) · [Screenshot](images/shaderglass-1.3.2-jp.png)
+
+### 한국어 · KR
+ShaderGlass 한국어판｜Windows 데스크톱 셰이더, CRT 필터 및 픽셀 확대 도구. 독립 실행 파일.
+
+[Download EXE](https://github.com/QianLieXian/ShaderGlass-chinese/releases/download/v1.3.2-i18n.1/SG-1.3.2-KR-.exe) · [Screenshot](images/shaderglass-1.3.2-kr.png)
+
+### Русский · RU
+ShaderGlass на русском — русифицированная программа для GPU-шейдеров и CRT-фильтров на Windows. Отдельный EXE.
+
+[Download EXE](https://github.com/QianLieXian/ShaderGlass-chinese/releases/download/v1.3.2-i18n.1/SG-1.3.2-RU-.exe) · [Screenshot](images/shaderglass-1.3.2-ru.png)
+
+### Deutsch · DE
+ShaderGlass auf Deutsch – GPU-Shader-Overlay und CRT-Filter für Windows, portable EXE.
+
+[Download EXE](https://github.com/QianLieXian/ShaderGlass-chinese/releases/download/v1.3.2-i18n.1/SG-1.3.2-DE-Deutsch.exe) · [Screenshot](images/shaderglass-1.3.2-de.png)
+
+### Français · FR
+ShaderGlass en français — superposition de shaders GPU et filtres CRT pour Windows, EXE autonome.
+
+[Download EXE](https://github.com/QianLieXian/ShaderGlass-chinese/releases/download/v1.3.2-i18n.1/SG-1.3.2-FR-Francais.exe) · [Screenshot](images/shaderglass-1.3.2-fr.png)
+
+### Español · ES
+ShaderGlass en español: superposición de sombreadores GPU y filtros CRT para Windows. EXE independiente.
+
+[Download EXE](https://github.com/QianLieXian/ShaderGlass-chinese/releases/download/v1.3.2-i18n.1/SG-1.3.2-ES-Espanol.exe) · [Screenshot](images/shaderglass-1.3.2-es.png)
+
+### Português (Brasil) · BR
+ShaderGlass em português do Brasil (PT-BR): shaders GPU e filtros CRT no Windows, EXE portátil.
+
+[Download EXE](https://github.com/QianLieXian/ShaderGlass-chinese/releases/download/v1.3.2-i18n.1/SG-1.3.2-BR-Portugues-Brasil.exe) · [Screenshot](images/shaderglass-1.3.2-br.png)
+
+### Türkçe · TR
+ShaderGlass Türkçe sürüm: Windows masaüstü için GPU gölgelendirici ve CRT filtre aracı, bağımsız EXE.
+
+[Download EXE](https://github.com/QianLieXian/ShaderGlass-chinese/releases/download/v1.3.2-i18n.1/SG-1.3.2-TR-Turkce.exe) · [Screenshot](images/shaderglass-1.3.2-tr.png)
+
+### English (official)
+[Original ShaderGlass Windows x64](https://github.com/mausimus/ShaderGlass/releases/tag/v1.3.2) — English is supported by the original release.
+
+---
+
 ### 功能特性
 
 * 在桌面、浮动窗口或全屏模式下应用着色器效果
