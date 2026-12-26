@@ -1,0 +1,98 @@
+name: ShaderGlass multilingual builds
+
+on:
+  workflow_dispatch:
+  push:
+    branches: ['localization/1.3.2']
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -X utf8 localization/test_staging.py
+  compile:
+    needs: audit
+    runs-on: windows-2022
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {locale: CN, name: 'SG-1.3.2-CN-中文.exe'}
+          - {locale: TW, name: 'SG-1.3.2-TW-繁體中文.exe'}
+          - {locale: JP, name: 'SG-1.3.2-JP-日本語.exe'}
+          - {locale: KR, name: 'SG-1.3.2-KR-한국어.exe'}
+          - {locale: RU, name: 'SG-1.3.2-RU-Русский.exe'}
+          - {locale: FR, name: 'SG-1.3.2-FR-Français.exe'}
+          - {locale: DE, name: 'SG-1.3.2-DE-Deutsch.exe'}
+          - {locale: ES, name: 'SG-1.3.2-ES-Español.exe'}
+          - {locale: BR, name: 'SG-1.3.2-BR-Português-Brasil.exe'}
+          - {locale: TR, name: 'SG-1.3.2-TR-Türkçe.exe'}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: microsoft/setup-msbuild@v2
+      - name: Stage and build x64
+        env:
+          SG_LOCALE: ${{ matrix.locale }}
+        run: |
+          python -X utf8 localization/build_locale.py --stage $env:SG_LOCALE
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          msbuild ShaderGlass.sln /m /p:Configuration=Release /p:Platform=x64
+          exit $LASTEXITCODE
+      - name: Check executable version and live localized UI
+        timeout-minutes: 4
+        env:
+          SG_LOCALE: ${{ matrix.locale }}
+          SG_NAME: ${{ matrix.name }}
+        run: |
+          $exe = Get-Item -LiteralPath x64/Release/ShaderGlass.exe -ErrorAction Stop
+          if ($exe.VersionInfo.ProductVersion -ne '1.3.2') { throw "Unexpected version: $($exe.VersionInfo.ProductVersion)" }
+          python -X utf8 localization/check_windows.py $exe.FullName $env:SG_LOCALE
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          New-Item -ItemType Directory -Path dist -Force | Out-Null
+          Copy-Item -LiteralPath $exe.FullName -Destination (Join-Path dist $env:SG_NAME)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sg-win64-${{ matrix.locale }}
+          path: dist/*.exe
+          if-no-files-found: error
+  release:
+    if: github.ref == 'refs/heads/localization/1.3.2'
+    needs: compile
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: sg-win64-*
+          path: release
+          merge-multiple: true
+      - name: Publish verified executables
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          SG_RELEASE: v1.3.2-i18n.1
+        run: |
+          set -euo pipefail
+          export LC_ALL=C.UTF-8
+          cd release
+          for locale in CN TW JP KR RU FR DE ES BR TR; do
+            files=(SG-1.3.2-"$locale"-*.exe)
+            test "${#files[@]}" -eq 1
+            test -s "${files[0]}"
+          done
+          test "$(find . -maxdepth 1 -name '*.exe' | wc -l)" -eq 10
+          sha256sum -- *.exe > SHA256SUMS.txt
+          if gh release view "$SG_RELEASE" >/dev/null 2>&1; then
+            echo "::error::Release already exists; refusing to overwrite assets."
+            exit 1
+          fi
+          gh release create "$SG_RELEASE" --draft --target "$GITHUB_SHA" \
+            --title 'ShaderGlass 1.3.2 · Windows 多语言独立版' \
+            --notes-file ../localization/release-notes.md -- *.exe SHA256SUMS.txt
+          gh release edit "$SG_RELEASE" --draft=false --prerelease=false --latest=false

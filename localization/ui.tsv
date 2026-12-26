@@ -1,0 +1,188 @@
+source	TW	JP	KR	RU	FR	DE	ES	BR	TR
+处理	處理	処理	처리	Обработка	Traitement	Verarbeitung	Procesamiento	Processamento	İşleme
+开始	開始	開始	시작	Запустить	Démarrer	Starten	Iniciar	Iniciar	Başlat
+停止	停止	停止	중지	Остановить	Arrêter	Stoppen	Detener	Parar	Durdur
+暂停/继续	暫停／繼續	一時停止／再開	일시 정지/계속	Пауза/продолжить	Pause/reprendre	Pause/Fortsetzen	Pausar/reanudar	Pausar/retomar	Duraklat/sürdür
+全局快捷键	全域快速鍵	グローバルショートカット	전역 단축키	Глобальные сочетания клавиш	Raccourcis globaux	Globale Tastenkürzel	Atajos globales	Atalhos globais	Genel kısayollar
+启用	啟用	有効にする	사용	Включить	Activer	Aktivieren	Activar	Ativar	Etkinleştir
+全屏…	全螢幕…	全画面…	전체 화면…	Полноэкранный режим…	Plein écran…	Vollbild…	Pantalla completa…	Tela cheia…	Tam ekran…
+截屏…	擷取畫面…	スクリーンショット…	스크린샷…	Снимок экрана…	Capture d’écran…	Bildschirmfoto…	Captura de pantalla…	Captura de tela…	Ekran görüntüsü…
+切换着色器…	切換著色器…	シェーダーの切り替え…	셰이더 전환…	Переключение шейдера…	Basculer le shader…	Shader umschalten…	Alternar sombreador…	Alternar shader…	Gölgelendiriciyi değiştir…
+捕获光标…	擷取游標…	カーソルのキャプチャ…	커서 캡처…	Захват курсора…	Capturer le pointeur…	Mauszeiger erfassen…	Capturar el cursor…	Capturar o cursor…	İmleci yakala…
+开始/停止…	開始／停止…	開始／停止…	시작/중지…	Запуск/остановка…	Démarrer/arrêter…	Starten/Stoppen…	Iniciar/detener…	Iniciar/parar…	Başlat/durdur…
+显示/隐藏菜单…	顯示／隱藏選單…	メニューの表示切替…	메뉴 표시 전환…	Показать/скрыть меню…	Afficher/masquer le menu…	Menü ein-/ausblenden…	Mostrar/ocultar menú…	Mostrar/ocultar menu…	Menüyü göster/gizle…
+显示/隐藏菜单	顯示／隱藏選單	メニューの表示切替	메뉴 표시 전환	Показать/скрыть меню	Afficher/masquer le menu	Menü ein-/ausblenden	Mostrar/ocultar menú	Mostrar/ocultar menu	Menüyü göster/gizle
+记住窗口位置	記住視窗位置	ウィンドウ位置を記憶	창 위치 기억	Запомнить положение окна	Mémoriser la position de la fenêtre	Fensterposition merken	Recordar posición de la ventana	Lembrar posição da janela	Pencere konumunu hatırla
+防止电脑休眠	防止電腦睡眠	スリープを抑止	절전 모드 방지	Не переходить в спящий режим	Empêcher la mise en veille	Ruhezustand verhindern	Impedir suspensión	Impedir suspensão	Uyku modunu engelle
+默认	預設	既定	기본값	По умолчанию	Par défaut	Standard	Predeterminado	Padrão	Varsayılan
+渲染器	算繪引擎	レンダラー	렌더러	Рендерер	Moteur de rendu	Renderer	Motor de renderizado	Renderizador	İşleyici
+记住帧率	記住影格率	フレームレートを記憶	프레임 속도 기억	Запомнить частоту кадров	Mémoriser la cadence	Bildrate merken	Recordar velocidad de fotogramas	Lembrar taxa de quadros	Kare hızını hatırla
+高级	進階	詳細設定	고급	Дополнительно	Avancé	Erweitert	Avanzado	Avançado	Gelişmiş
+修改以下选项后须重启	變更下列選項後須重新啟動	以下の変更には再起動が必要です	다음 설정을 바꾸면 다시 시작해야 합니다	После изменения нужен перезапуск	Redémarrage requis après modification	Änderungen erfordern einen Neustart	Hay que reiniciar tras cambiar estas opciones	Reinicie após alterar estas opções	Değişiklikler yeniden başlatma gerektirir
+使用翻转模式	使用翻轉模式	フリップモデルを使用	플립 모델 사용	Использовать модель Flip	Utiliser le modèle Flip	Flip-Modell verwenden	Usar modelo de volteo	Usar modelo de apresentação Flip	Flip modelini kullan
+允许画面撕裂	允許畫面撕裂	ティアリングを許可	화면 찢어짐 허용	Разрешить разрывы изображения	Autoriser le déchirement de l’image	Tearing zulassen	Permitir desgarro de imagen	Permitir cortes na imagem (tearing)	Ekran yırtılmasına izin ver
+最高捕获帧率	最高擷取影格率	キャプチャの最大フレームレート	최대 캡처 프레임 속도	Предельная частота захвата	Cadence maximale de capture	Maximale Aufnahmebildrate	Velocidad máxima de captura	Taxa máxima de captura	En yüksek yakalama kare hızı
+启用 HDR（强制使用翻转模式）	啟用 HDR（強制使用翻轉模式）	HDR を有効にする（フリップモデルを強制）	HDR 사용(플립 모델 강제)	Включить HDR (принудительно Flip)	Activer le HDR (impose le modèle Flip)	HDR aktivieren (erzwingt Flip-Modell)	Activar HDR (fuerza el modelo de volteo)	Ativar HDR (força o modelo Flip)	HDR’yi etkinleştir (Flip modeli zorunlu)
+加载配置…	載入設定檔…	プロファイルを読み込む…	프로필 불러오기…	Загрузить профиль…	Charger un profil…	Profil laden…	Cargar perfil…	Carregar perfil…	Profil yükle…
+另存配置…	另存設定檔…	プロファイルに名前を付けて保存…	다른 이름으로 프로필 저장…	Сохранить профиль как…	Enregistrer le profil sous…	Profil speichern unter…	Guardar perfil como…	Salvar perfil como…	Profili farklı kaydet…
+设为默认配置	設為預設設定檔	既定のプロファイルに設定	기본 프로필로 설정	Сделать профилем по умолчанию	Définir comme profil par défaut	Als Standardprofil festlegen	Establecer perfil predeterminado	Definir como perfil padrão	Varsayılan profil yap
+移除默认配置	移除預設設定檔	既定のプロファイルを削除	기본 프로필 제거	Удалить профиль по умолчанию	Supprimer le profil par défaut	Standardprofil entfernen	Quitar perfil predeterminado	Remover perfil padrão	Varsayılan profili kaldır
+退出	結束	終了	종료	Выход	Quitter	Beenden	Salir	Sair	Çıkış
+输入	輸入	入力	입력	Вход	Entrée	Eingabe	Entrada	Entrada	Giriş
+桌面	桌面	デスクトップ	바탕 화면	Рабочий стол	Bureau	Desktop	Escritorio	Área de trabalho	Masaüstü
+锁定当前区域	鎖定目前區域	現在の領域を固定	현재 영역 고정	Закрепить текущую область	Verrouiller la zone actuelle	Aktuellen Bereich fixieren	Fijar zona actual	Fixar área atual	Geçerli alanı sabitle
+窗口	視窗	ウィンドウ	창	Окно	Fenêtre	Fenster	Ventana	Janela	Pencere
+设备	裝置	デバイス	장치	Устройство	Périphérique	Gerät	Dispositivo	Dispositivo	Aygıt
+未找到设备	找不到裝置	デバイスが見つかりません	장치를 찾을 수 없음	Устройства не найдены	Aucun périphérique détecté	Keine Geräte gefunden	No se encontraron dispositivos	Nenhum dispositivo encontrado	Aygıt bulunamadı
+文件…	檔案…	ファイル…	파일…	Файл…	Fichier…	Datei…	Archivo…	Arquivo…	Dosya…
+裁剪…	裁切…	切り抜き…	자르기…	Обрезать…	Rogner…	Zuschneiden…	Recortar…	Recortar…	Kırp…
+捕获光标	擷取游標	カーソルをキャプチャ	커서 캡처	Захватывать курсор	Capturer le pointeur	Mauszeiger erfassen	Capturar el cursor	Capturar o cursor	İmleci yakala
+移除黄色边框（仅 Windows 11）	移除黃色外框（限 Windows 11）	黄色い枠を非表示（Windows 11 のみ）	노란 테두리 숨기기(Windows 11 전용)	Убрать жёлтую рамку (только Windows 11)	Supprimer le cadre jaune (Windows 11 uniquement)	Gelben Rahmen entfernen (nur Windows 11)	Quitar el marco amarillo (solo Windows 11)	Remover borda amarela (somente Windows 11)	Sarı çerçeveyi kaldır (yalnızca Windows 11)
+输出	輸出	出力	출력	Выход	Sortie	Ausgabe	Salida	Saída	Çıkış
+模式	模式	モード	모드	Режим	Mode	Modus	Modo	Modo	Mod
+玻璃覆盖	玻璃覆蓋	ガラスオーバーレイ	유리 오버레이	Стеклянное наложение	Superposition verre	Glas-Overlay	Superposición de vidrio	Sobreposição de vidro	Cam katmanı
+克隆	複製	クローン	복제	Клон	Clonage	Klon	Clonación	Clonagem	Klon
+实心	攔截滑鼠	マウス操作を受け取る	마우스 입력 받기	Перехватывать мышь	Intercepter les clics	Mausklicks abfangen	Interceptar clics	Interceptar cliques	Fare tıklamalarını yakala
+鼠标穿透	滑鼠穿透	マウス操作を透過	마우스 입력 통과	Пропускать клики	Laisser passer les clics	Mausklicks durchlassen	Dejar pasar clics	Deixar cliques passarem	Fare tıklamalarını geçir
+翻转	翻轉	反転	뒤집기	Отражение	Retournement	Spiegeln	Voltear	Inverter	Aynala
+水平	水平	水平	가로	Горизонтально	Horizontal	Horizontal	Horizontal	Horizontal	Yatay
+垂直	垂直	垂直	세로	Вертикально	Vertical	Vertikal	Vertical	Vertical	Dikey
+方向	方向	向き	방향	Ориентация	Orientation	Ausrichtung	Orientación	Orientação	Yön
+着色器	著色器	シェーダー	셰이더	Шейдер	Shader	Shader	Sombreador	Shader	Gölgelendirici
+从着色器库选择…	從著色器庫選擇…	ライブラリから選択…	라이브러리에서 선택…	Выбрать из библиотеки…	Choisir dans la bibliothèque…	Aus Bibliothek wählen…	Elegir de la biblioteca…	Escolher da biblioteca…	Kitaplıktan seç…
+下一个	下一個	次へ	다음	Следующий	Suivant	Weiter	Siguiente	Próximo	Sonraki
+随机	隨機	ランダム	무작위	Случайный	Aléatoire	Zufällig	Aleatorio	Aleatório	Rastgele
+导入自定义着色器…	匯入自訂著色器…	カスタムシェーダーを読み込む…	사용자 셰이더 가져오기…	Импортировать свой шейдер…	Importer un shader personnalisé…	Eigenen Shader importieren…	Importar sombreador personalizado…	Importar shader personalizado…	Özel gölgelendirici içe aktar…
+参数…	參數…	パラメーター…	매개변수…	Параметры…	Paramètres…	Parameter…	Parámetros…	Parâmetros…	Parametreler…
+帮助	說明	ヘルプ	도움말	Справка	Aide	Hilfe	Ayuda	Ajuda	Yardım
+ShaderGlass v1.3.2 简体中文版	ShaderGlass v1.3.2 繁體中文版（測試）	ShaderGlass v1.3.2 日本語（試験翻訳）	ShaderGlass v1.3.2 한국어(시험 번역)	ShaderGlass v1.3.2 (тестовый перевод)	ShaderGlass v1.3.2 (traduction en test)	ShaderGlass v1.3.2 (Testübersetzung)	ShaderGlass v1.3.2 (traducción en pruebas)	ShaderGlass v1.3.2 (tradução em teste)	ShaderGlass v1.3.2 (deneme çevirisi)
+支持 Windows 10 2004 及更新版本	支援 Windows 10 2004 以上版本	Windows 10 2004 以降に対応	Windows 10 2004 이상 지원	Поддерживается Windows 10 2004 и новее	Compatible avec Windows 10 2004 et versions ultérieures	Unterstützt Windows 10 2004 oder neuer	Compatible con Windows 10 2004 o posterior	Compatível com Windows 10 2004 ou posterior	Windows 10 2004 ve üzeri desteklenir
+在线手册	線上手冊	オンラインマニュアル	온라인 설명서	Онлайн-руководство	Manuel en ligne	Online-Handbuch	Manual en línea	Manual on-line	Çevrimiçi kılavuz
+确定	確定	OK	확인	ОК	OK	OK	Aceptar	OK	Tamam
+取消	取消	キャンセル	취소	Отмена	Annuler	Abbrechen	Cancelar	Cancelar	İptal
+裁剪输入	裁切輸入	入力を切り抜く	입력 자르기	Обрезка входного изображения	Rogner l’entrée	Eingabe zuschneiden	Recortar entrada	Recortar entrada	Girdiyi kırp
+重置	重設	リセット	초기화	Сбросить	Réinitialiser	Zurücksetzen	Restablecer	Redefinir	Sıfırla
+编辑快捷键	編輯快速鍵	ショートカットを編集	단축키 편집	Настроить сочетание клавиш	Modifier le raccourci	Tastenkürzel ändern	Editar atajo	Editar atalho	Kısayolu düzenle
+选择着色器	選擇著色器	シェーダーの選択	셰이더 선택	Выбор шейдера	Choix du shader	Shader auswählen	Elegir sombreador	Selecionar shader	Gölgelendirici seç
+着色器参数	著色器參數	シェーダーパラメーター	셰이더 매개변수	Параметры шейдера	Paramètres du shader	Shader-Parameter	Parámetros del sombreador	Parâmetros do shader	Gölgelendirici parametreleri
+像素大小滑块	像素大小滑桿	ピクセルサイズのスライダー	픽셀 크기 슬라이더	Ползунок размера пикселя	Curseur de taille des pixels	Regler für Pixelgröße	Control de tamaño de píxel	Controle do tamanho do pixel	Piksel boyutu kaydırıcısı
+像素大小	像素大小	ピクセルサイズ	픽셀 크기	Размер пикселя	Taille du pixel	Pixelgröße	Tamaño de píxel	Tamanho do pixel	Piksel boyutu
+变形宽银幕	變形寬螢幕	アナモルフィック	아나모픽	Анаморфотные	Anamorphique	Anamorphotisch	Anamórfico	Anamórfico	Anamorfik
+抗锯齿	反鋸齒	アンチエイリアス	안티앨리어싱	Сглаживание	Anticrénelage	Kantenglättung	Suavizado de bordes	Suavização de bordas	Kenar yumuşatma
+屏幕外框	螢幕外框	ベゼル	화면 베젤	Обрамление экрана	Cadre d’écran	Bildschirmrahmen	Marco de pantalla	Moldura da tela	Ekran çerçevesi
+模糊	模糊	ぼかし	흐림	Размытие	Flou	Weichzeichnung	Desenfoque	Desfoque	Bulanıklaştırma
+边框	邊框	枠	테두리	Границы	Bordures	Ränder	Bordes	Bordas	Kenarlık
+卡通渲染	卡通算繪	セルシェーディング	셀 셰이딩	Сел-шейдинг	Rendu cel-shading	Cel-Shading	Sombreado tipo cel	Renderização cel-shading	Çizgi film gölgeleme
+CRT 效果	CRT 效果	CRT 効果	CRT 효과	Эффекты ЭЛТ	Effets CRT	CRT-Effekte	Efectos CRT	Efeitos CRT	CRT efektleri
+去模糊	消除模糊	ぼけの補正	흐림 제거	Устранение размытия	Correction du flou	Unschärfe reduzieren	Eliminar desenfoque	Remover desfoque	Bulanıklık giderme
+去隔行	去交錯	インターレース解除	디인터레이싱	Деинтерлейсинг	Désentrelacement	Deinterlacing	Desentrelazado	Desentrelaçamento	Taramayı birleştirme
+降噪	降噪	ノイズ低減	노이즈 제거	Шумоподавление	Réduction du bruit	Rauschminderung	Reducción de ruido	Redução de ruído	Gürültü azaltma
+抖动	遞色	ディザリング	디더링	Дизеринг	Tramage	Dithering	Tramado	Pontilhamento	Renk taklidi
+边缘平滑	邊緣平滑	輪郭の平滑化	윤곽선 부드럽게	Смягчение контуров	Lissage des contours	Konturen glätten	Alisado de contornos	Suavização de contornos	Hat yumuşatma
+胶片	底片	フィルム	필름	Киноплёнка	Pellicule	Filmlook	Película	Película	Film
+通用	一般	汎用	일반	Общие	Général	Allgemein	General	Geral	Genel
+掌机	掌上型主機	携帯ゲーム機	휴대용 게임기	Портативные консоли	Consoles portables	Handhelds	Consolas portátiles	Consoles portáteis	El konsolları
+色彩调整	色彩調整	色調整	색 조정	Коррекция цвета	Réglage des couleurs	Farbanpassung	Ajuste de color	Ajuste de cores	Renk ayarı
+主机边框	遊戲主機邊框	ゲーム機の枠	콘솔 테두리	Рамки консолей	Cadres de console	Konsolenrahmen	Marcos de consola	Molduras de console	Konsol kenarlıkları
+插值	內插	補間	보간	Интерполяция	Interpolation	Interpolation	Interpolación	Interpolação	Enterpolasyon
+线性伽马预设	線性伽瑪預設	リニアガンマプリセット	선형 감마 프리셋	Пресеты линейной гаммы	Préréglages gamma linéaire	Lineare Gamma-Voreinstellungen	Preajustes de gamma lineal	Predefinições de gama linear	Doğrusal gama hazır ayarları
+线性	線性	リニア	선형	Линейные	Linéaire	Linear	Lineal	Linear	Doğrusal
+其他	其他	その他	기타	Прочие	Divers	Sonstiges	Otros	Outros	Diğer
+运动插帧	動態插補	動き補間	동작 보간	Интерполяция движения	Interpolation du mouvement	Bewegungsinterpolation	Interpolación de movimiento	Interpolação de movimento	Hareket enterpolasyonu
+运动模糊	動態模糊	モーションブラー	모션 블러	Размытие в движении	Flou de mouvement	Bewegungsunschärfe	Desenfoque de movimiento	Desfoque de movimento	Hareket bulanıklığı
+NES 原始调色板	NES 原始色盤	NES 生パレット	NES 원본 팔레트	Исходная палитра NES	Palette NES brute	NES-Rohpalette	Paleta original de NES	Paleta original do NES	Ham NES paleti
+像素画缩放	像素圖縮放	ピクセルアートの拡縮	픽셀 아트 확대/축소	Масштабирование пиксель-арта	Mise à l’échelle du pixel art	Pixelgrafik skalieren	Escalado de arte de píxeles	Escala de arte em pixels	Piksel sanatı ölçekleme
+预设	預設組合	プリセット	프리셋	Пресеты	Préréglages	Voreinstellungen	Preajustes	Predefinições	Hazır ayarlar
+降采样	降採樣	ダウンサンプリング	다운샘플링	Понижение разрешения	Sous-échantillonnage	Herunterskalieren	Submuestreo	Subamostragem	Alt örnekleme
+掌机色彩查找表	掌上型主機色彩查閱表	携帯ゲーム機のカラー LUT	휴대용 게임기 색 LUT	Таблицы цвета портативных консолей	LUT de consoles portables	Handheld-Farb-LUTs	LUT de consolas portátiles	LUTs de consoles portáteis	El konsolu renk LUT’ları
+像素透明度	像素透明度	ピクセルの透明度	픽셀 투명도	Прозрачность пикселей	Transparence des pixels	Pixeltransparenz	Transparencia de píxel	Transparência do pixel	Piksel saydamlığı
+扫描线	掃描線	走査線	주사선	Строки развёртки	Lignes de balayage	Scanlines	Líneas de barrido	Linhas de varredura	Tarama çizgileri
+锐化	銳利化	シャープ化	선명하게	Повышение резкости	Netteté	Schärfen	Nitidez	Nitidez	Keskinleştirme
+立体 3D	立體 3D	立体視 3D	입체 3D	Стерео 3D	3D stéréoscopique	Stereoskopisches 3D	3D estereoscópico	3D estereoscópico	Stereoskopik 3B
+基础	基本	基本	기본	Базовые	De base	Basis	Básicos	Básicos	Temel
+孔栅	孔柵	アパーチャーグリル	애퍼처 그릴	Апертурная решётка	Grille d’ouverture	Streifenmaske	Rejilla de apertura	Grade de abertura	Açıklık ızgarası
+荫罩	蔭罩	シャドーマスク	섀도 마스크	Теневая маска	Masque perforé	Lochmaske	Máscara de sombra	Máscara de sombra	Gölge maskesi
+槽形遮罩	槽形遮罩	スロットマスク	슬롯 마스크	Щелевая маска	Masque à fentes	Schlitzmaske	Máscara ranurada	Máscara de fendas	Yarık maskesi
+曲面屏	曲面螢幕	曲面画面	곡면 화면	Изогнутый экран	Écran incurvé	Gewölbter Bildschirm	Pantalla curva	Tela curva	Kavisli ekran
+平面屏	平面螢幕	平面画面	평면 화면	Плоский экран	Écran plat	Flachbildschirm	Pantalla plana	Tela plana	Düz ekran
+电视输出	電視輸出	テレビ出力	TV 출력	ТВ-выход	Sortie TV	TV-Ausgabe	Salida de TV	Saída de TV	TV çıkışı
+电视隔行输出	電視交錯輸出	テレビのインターレース出力	TV 인터레이스 출력	Чересстрочный ТВ-выход	Sortie TV entrelacée	TV-Ausgabe mit Zeilensprung	Salida de TV entrelazada	Saída de TV entrelaçada	Geçmeli TV çıkışı
+测试	測試	テスト	테스트	Тесты	Tests	Tests	Pruebas	Testes	Testler
+着色器目录	著色器目錄	シェーダー一覧	셰이더 목록	Каталог шейдеров	Catalogue de shaders	Shader-Katalog	Catálogo de sombreadores	Catálogo de shaders	Gölgelendirici kataloğu
+搜索结果	搜尋結果	検索結果	검색 결과	Результаты поиска	Résultats de recherche	Suchergebnisse	Resultados de búsqueda	Resultados da busca	Arama sonuçları
+搜索：	搜尋：	検索：	검색:	Поиск:	Rechercher :	Suche:	Buscar:	Buscar:	Ara:
+清空	清除	クリア	지우기	Очистить	Effacer	Leeren	Limpiar	Limpar	Temizle
+个人收藏	我的最愛	お気に入り	즐겨찾기	Избранное	Favoris	Favoriten	Favoritos	Favoritos	Favoriler
+已导入	已匯入	インポート済み	가져온 항목	Импортированные	Importés	Importiert	Importados	Importados	İçe aktarılanlar
+社区精选	社群精選	コミュニティのおすすめ	커뮤니티 추천	Выбор сообщества	Sélection de la communauté	Community-Empfehlungen	Selección de la comunidad	Seleção da comunidade	Topluluk seçkisi
+添加收藏	加入最愛	お気に入りに追加	즐겨찾기 추가	В избранное	Ajouter aux favoris	Zu Favoriten hinzufügen	Añadir a favoritos	Adicionar aos favoritos	Favorilere ekle
+取消收藏	移除最愛	お気に入りから削除	즐겨찾기 제거	Из избранного	Retirer des favoris	Aus Favoriten entfernen	Quitar de favoritos	Remover dos favoritos	Favorilerden çıkar
+参数	參數	パラメーター	매개변수	Параметры	Paramètres	Parameter	Parámetros	Parâmetros	Parametreler
+无（不使用着色器）	無（不使用著色器）	なし（シェーダー不使用）	없음(셰이더 사용 안 함)	Без шейдера	Aucun (sans shader)	Kein Shader	Ninguno (sin sombreador)	Nenhum (sem shader)	Yok (gölgelendirici kullanılmaz)
+RetroArch 着色器库	RetroArch 著色器庫	RetroArch シェーダーライブラリ	RetroArch 셰이더 라이브러리	Библиотека шейдеров RetroArch	Bibliothèque de shaders RetroArch	RetroArch-Shaderbibliothek	Biblioteca de sombreadores de RetroArch	Biblioteca de shaders do RetroArch	RetroArch gölgelendirici kitaplığı
+参数（%zu）	參數（%zu）	パラメーター（%zu）	매개변수(%zu)	Параметры (%zu)	Paramètres (%zu)	Parameter (%zu)	Parámetros (%zu)	Parâmetros (%zu)	Parametreler (%zu)
+Unable to load CaptureLib	無法載入 CaptureLib	CaptureLib を読み込めません	CaptureLib를 불러올 수 없습니다	Не удалось загрузить CaptureLib	Impossible de charger CaptureLib	CaptureLib konnte nicht geladen werden	No se ha podido cargar CaptureLib	Não foi possível carregar CaptureLib	CaptureLib yüklenemedi
+Invalid CaptureLib interface	CaptureLib 介面無效	CaptureLib のインターフェースが無効です	CaptureLib 인터페이스가 올바르지 않습니다	Недопустимый интерфейс CaptureLib	Interface de CaptureLib non valide	Ungültige CaptureLib-Schnittstelle	Interfaz de CaptureLib no válida	Interface do CaptureLib inválida	CaptureLib arabirimi geçersiz
+Unsupported CaptureLib version	不支援此版本的 CaptureLib	この CaptureLib のバージョンには対応していません	이 버전의 CaptureLib는 지원되지 않습니다	Версия CaptureLib не поддерживается	Version de CaptureLib non prise en charge	CaptureLib-Version wird nicht unterstützt	Versión de CaptureLib no compatible	Versão do CaptureLib não compatível	CaptureLib sürümü desteklenmiyor
+Failed to initialize CaptureLib	無法初始化 CaptureLib	CaptureLib を初期化できません	CaptureLib를 초기화할 수 없습니다	Не удалось инициализировать CaptureLib	Impossible d’initialiser CaptureLib	CaptureLib konnte nicht initialisiert werden	No se ha podido inicializar CaptureLib	Não foi possível inicializar CaptureLib	CaptureLib başlatılamadı
+Unable to start CaptureLib	無法啟動 CaptureLib	CaptureLib を起動できません	CaptureLib를 시작할 수 없습니다	Не удалось запустить CaptureLib	Impossible de démarrer CaptureLib	CaptureLib konnte nicht gestartet werden	No se ha podido iniciar CaptureLib	Não foi possível iniciar CaptureLib	CaptureLib çalıştırılamadı
+正在编译着色器…	正在編譯著色器…	シェーダーをコンパイル中…	셰이더 컴파일 중…	Компиляция шейдера…	Compilation du shader…	Shader wird kompiliert…	Compilando sombreador…	Compilando shader…	Gölgelendirici derleniyor…
+Unable to initialize Media Foundation Capture	無法初始化 Media Foundation 擷取	Media Foundation キャプチャを初期化できません	Media Foundation 캡처를 초기화할 수 없습니다	Не удалось инициализировать захват Media Foundation	Impossible d’initialiser la capture Media Foundation	Media-Foundation-Aufnahme konnte nicht initialisiert werden	No se ha podido inicializar la captura de Media Foundation	Não foi possível inicializar a captura do Media Foundation	Media Foundation yakalama başlatılamadı
+Stream not selected	未選擇串流	ストリームが選択されていません	스트림이 선택되지 않았습니다	Поток не выбран	Aucun flux sélectionné	Kein Datenstrom ausgewählt	No se ha seleccionado un flujo	Nenhum fluxo selecionado	Akış seçilmedi
+Device format not found	找不到裝置格式	デバイスの形式が見つかりません	장치 형식을 찾을 수 없습니다	Формат устройства не найден	Format du périphérique introuvable	Geräteformat nicht gefunden	No se ha encontrado el formato del dispositivo	Formato do dispositivo não encontrado	Aygıt biçimi bulunamadı
+输入的字符过多。	輸入的字元過多。	入力した文字が多すぎます。	입력한 문자가 너무 많습니다.	Слишком много символов.	Trop de caractères saisis.	Zu viele Zeichen eingegeben.	Se han introducido demasiados caracteres.	Você digitou caracteres demais.	Çok fazla karakter girdiniz.
+错误	錯誤	エラー	오류	Ошибка	Erreur	Fehler	Error	Erro	Hata
+请输入有效数值。	請輸入有效數值。	有効な数値を入力してください。	올바른 숫자를 입력하세요.	Введите допустимое число.	Saisissez un nombre valide.	Geben Sie eine gültige Zahl ein.	Introduce un valor numérico válido.	Digite um número válido.	Geçerli bir sayı girin.
+恢复默认	還原預設值	既定値に戻す	기본값 복원	Сбросить	Rétablir	Zurücksetzen	Restablecer	Restaurar	Varsayılana dön
+关闭	關閉	閉じる	닫기	Закрыть	Fermer	Schließen	Cerrar	Fechar	Kapat
+Unknown format 	未知格式：	不明な形式：	알 수 없는 형식: 	Неизвестный формат: 	Format inconnu : 	Unbekanntes Format: 	Formato desconocido: 	Formato desconhecido: 	Bilinmeyen biçim: 
+This shouldn't happen	發生非預期錯誤	予期しないエラーが発生しました	예기치 않은 오류가 발생했습니다	Непредвиденная ошибка	Erreur inattendue	Unerwarteter Fehler	Error inesperado	Erro inesperado	Beklenmeyen hata
+Unable to create framebuffer	無法建立畫面緩衝區	フレームバッファーを作成できません	프레임 버퍼를 만들 수 없습니다	Не удалось создать кадровый буфер	Impossible de créer le tampon d’image	Bildpuffer konnte nicht erstellt werden	No se ha podido crear el búfer de fotogramas	Não foi possível criar o buffer de quadros	Kare arabelleği oluşturulamadı
+找不到配置文件：	找不到設定檔：	プロファイルが見つかりません：	프로필을 찾을 수 없습니다: 	Профиль не найден: 	Profil introuvable : 	Profil nicht gefunden: 	No se ha encontrado el perfil: 	Perfil não encontrado: 	Profil bulunamadı: 
+加载配置失败：	無法載入設定檔：	プロファイルを読み込めません：	프로필을 불러올 수 없습니다: 	Не удалось загрузить профиль: 	Impossible de charger le profil : 	Profil konnte nicht geladen werden: 	No se ha podido cargar el perfil: 	Não foi possível carregar o perfil: 	Profil yüklenemedi: 
+ShaderGlass 配置 (*.sgp)	ShaderGlass 設定檔 (*.sgp)	ShaderGlass プロファイル (*.sgp)	ShaderGlass 프로필 (*.sgp)	Профили ShaderGlass (*.sgp)	Profils ShaderGlass (*.sgp)	ShaderGlass-Profile (*.sgp)	Perfiles de ShaderGlass (*.sgp)	Perfis do ShaderGlass (*.sgp)	ShaderGlass profilleri (*.sgp)
+所有文件 (*.*)	所有檔案 (*.*)	すべてのファイル (*.*)	모든 파일 (*.*)	Все файлы (*.*)	Tous les fichiers (*.*)	Alle Dateien (*.*)	Todos los archivos (*.*)	Todos os arquivos (*.*)	Tüm dosyalar (*.*)
+Slang 预设或着色器 (*.slangp;*.slang)	Slang 預設或著色器 (*.slangp;*.slang)	Slang プリセット／シェーダー (*.slangp;*.slang)	Slang 프리셋 또는 셰이더 (*.slangp;*.slang)	Пресеты и шейдеры Slang (*.slangp;*.slang)	Préréglages et shaders Slang (*.slangp;*.slang)	Slang-Voreinstellungen und -Shader (*.slangp;*.slang)	Preajustes y sombreadores Slang (*.slangp;*.slang)	Predefinições e shaders Slang (*.slangp;*.slang)	Slang hazır ayarları ve gölgelendiricileri (*.slangp;*.slang)
+Slang 预设 (*.slangp)	Slang 預設 (*.slangp)	Slang プリセット (*.slangp)	Slang 프리셋 (*.slangp)	Пресеты Slang (*.slangp)	Préréglages Slang (*.slangp)	Slang-Voreinstellungen (*.slangp)	Preajustes Slang (*.slangp)	Predefinições Slang (*.slangp)	Slang hazır ayarları (*.slangp)
+Slang 着色器 (*.slang)	Slang 著色器 (*.slang)	Slang シェーダー (*.slang)	Slang 셰이더 (*.slang)	Шейдеры Slang (*.slang)	Shaders Slang (*.slang)	Slang-Shader (*.slang)	Sombreadores Slang (*.slang)	Shaders Slang (*.slang)	Slang gölgelendiricileri (*.slang)
+图像 (*.png;*.jpg;*.gif)	圖片 (*.png;*.jpg;*.gif)	画像 (*.png;*.jpg;*.gif)	이미지 (*.png;*.jpg;*.gif)	Изображения (*.png;*.jpg;*.gif)	Images (*.png;*.jpg;*.gif)	Bilder (*.png;*.jpg;*.gif)	Imágenes (*.png;*.jpg;*.gif)	Imagens (*.png;*.jpg;*.gif)	Görüntüler (*.png;*.jpg;*.gif)
+内部错误	內部錯誤	内部エラー	내부 오류	Внутренняя ошибка	Erreur interne	Interner Fehler	Error interno	Erro interno	İç hata
+如需导入 RetroArch 预设包，请先安装到 RetroArch 目录，再从该目录导入。	若要匯入 RetroArch 預設套件，請先安裝到 RetroArch 目錄，再從該處匯入。	RetroArch のプリセット集は、先に RetroArch のフォルダーへインストールし、その場所からインポートしてください。	RetroArch 프리셋 묶음은 먼저 RetroArch 폴더에 설치한 다음 그 폴더에서 가져오세요.	Чтобы импортировать набор пресетов RetroArch, сначала установите его в папку RetroArch, затем импортируйте из этой папки.	Pour importer un pack de préréglages RetroArch, installez-le d’abord dans le dossier de RetroArch, puis importez-le depuis ce dossier.	Installieren Sie das RetroArch-Voreinstellungspaket zuerst im RetroArch-Ordner. Importieren Sie es dann von dort.	Para importar un paquete de preajustes de RetroArch, instálalo primero en la carpeta de RetroArch e impórtalo desde allí.	Para importar um pacote de predefinições do RetroArch, instale-o primeiro na pasta do RetroArch e importe-o a partir dela.	RetroArch hazır ayar paketini önce RetroArch klasörüne kurun, ardından oradan içe aktarın.
+选择窗口…	選擇視窗…	ウィンドウを選択…	창 선택…	Выбрать окно…	Choisir une fenêtre…	Fenster wählen…	Elegir ventana…	Selecionar janela…	Pencere seç…
+未找到捕获设备	找不到擷取裝置	キャプチャデバイスが見つかりません	캡처 장치를 찾을 수 없음	Устройства захвата не найдены	Aucun périphérique de capture détecté	Keine Aufnahmegeräte gefunden	No se encontraron dispositivos de captura	Nenhum dispositivo de captura encontrado	Yakalama aygıtı bulunamadı
+所有显示器	所有顯示器	すべてのモニター	모든 모니터	Все мониторы	Tous les écrans	Alle Monitore	Todos los monitores	Todos os monitores	Tüm monitörler
+当前显示器	目前顯示器	現在のモニター	현재 모니터	Текущий монитор	Écran actuel	Aktueller Monitor	Monitor actual	Monitor atual	Geçerli monitör
+选择桌面或窗口…	選擇桌面或視窗…	デスクトップまたはウィンドウを選択…	바탕 화면 또는 창 선택…	Выбрать рабочий стол или окно…	Choisir un bureau ou une fenêtre…	Desktop oder Fenster wählen…	Elegir escritorio o ventana…	Selecionar área de trabalho ou janela…	Masaüstü veya pencere seç…
+最近使用的配置	最近使用的設定檔	最近使ったプロファイル	최근 프로필	Недавние профили	Profils récents	Zuletzt verwendete Profile	Perfiles recientes	Perfis recentes	Son kullanılan profiller
+上一个	上一個	前へ	이전	Предыдущий	Précédent	Zurück	Anterior	Anterior	Önceki
+按 DPI 缩放调整（	依 DPI 比例調整（	DPI スケールに合わせる（	DPI 배율에 맞춤(	Учитывать масштаб DPI (	Adapter à l’échelle PPP (	An DPI-Skalierung anpassen (	Ajustar a la escala de PPP (	Ajustar à escala de DPI (	DPI ölçeğine uyarla (
+自由缩放	自由縮放	自由に拡縮	자유롭게 크기 조절	Свободный масштаб	Échelle libre	Freie Skalierung	Escala libre	Escala livre	Serbest ölçekleme
+保持缩放比例	鎖定縮放比例	拡大率を固定	배율 고정	Зафиксировать масштаб	Verrouiller l’échelle	Skalierung fixieren	Fijar escala	Fixar escala	Ölçeği sabitle
+缩放	縮放	拡大率	배율	Масштаб	Échelle	Skalierung	Escala	Escala	Ölçek
+宽高比校正	長寬比校正	アスペクト比補正	화면비 보정	Коррекция пропорций	Correction des proportions	Seitenverhältnis korrigieren	Corrección de relación de aspecto	Correção da proporção	En boy oranı düzeltmesi
+全屏	全螢幕	全画面	전체 화면	Полноэкранный режим	Plein écran	Vollbild	Pantalla completa	Tela cheia	Tam ekran
+着色器数量超出上限。	著色器數量超過上限。	シェーダー数が上限を超えました。	셰이더 개수가 제한을 초과했습니다.	Превышен предел числа шейдеров.	Nombre maximal de shaders dépassé.	Maximale Anzahl an Shadern überschritten.	Se ha superado el límite de sombreadores.	Limite de shaders excedido.	Gölgelendirici sayısı üst sınırı aştı.
+最近导入	最近匯入	最近インポートした項目	최근 가져온 항목	Недавний импорт	Imports récents	Zuletzt importiert	Importaciones recientes	Importações recentes	Son içe aktarılanlar
+ShaderGlass（尚未选择输入）	ShaderGlass（尚未選擇輸入）	ShaderGlass（入力未選択）	ShaderGlass(입력 선택 안 함)	ShaderGlass (источник не выбран)	ShaderGlass (aucune entrée sélectionnée)	ShaderGlass (keine Eingabe ausgewählt)	ShaderGlass (sin entrada seleccionada)	ShaderGlass (sem entrada selecionada)	ShaderGlass (giriş seçilmedi)
+ShaderGlass（已停止）	ShaderGlass（已停止）	ShaderGlass（停止中）	ShaderGlass(중지됨)	ShaderGlass (остановлено)	ShaderGlass (arrêté)	ShaderGlass (gestoppt)	ShaderGlass (detenido)	ShaderGlass (parado)	ShaderGlass (durduruldu)
+宽高比校正（像素高度）：	長寬比校正（像素高度）：	アスペクト比補正（ピクセルの高さ）：	화면비 보정(픽셀 높이):	Коррекция пропорций (высота пикселя):	Correction des proportions (hauteur du pixel) :	Seitenverhältniskorrektur (Pixelhöhe):	Corrección de aspecto (altura del píxel):	Correção de proporção (altura do pixel):	En boy oranı düzeltmesi (piksel yüksekliği):
+无法使用捕获 API，仅支持文件输入。	無法使用擷取 API，僅支援檔案輸入。	キャプチャ API を使用できません。ファイル入力のみ対応します。	캡처 API를 사용할 수 없어 파일 입력만 지원합니다.	API захвата недоступен. Можно открывать только файлы.	API de capture indisponible. Seule l’entrée fichier est prise en charge.	Aufnahme-API nicht verfügbar. Nur Dateieingabe möglich.	La API de captura no está disponible. Solo se admite la entrada desde archivos.	A API de captura está indisponível. Só é possível abrir arquivos.	Yakalama API’si kullanılamıyor. Yalnızca dosya girişi destekleniyor.
+不支持	不支援	非対応	지원 안 함	Не поддерживается	Non pris en charge	Nicht unterstützt	No compatible	Não compatível	Desteklenmiyor
+桌面/窗口	桌面／視窗	デスクトップ／ウィンドウ	바탕 화면/창	Рабочий стол/окно	Bureau/fenêtre	Desktop/Fenster	Escritorio/ventana	Área de trabalho/janela	Masaüstü/pencere
+当前捕获接口不支持玻璃覆盖模式。	目前的擷取介面不支援玻璃覆蓋模式。	現在のキャプチャ方式はガラスオーバーレイに対応していません。	현재 캡처 방식은 유리 오버레이 모드를 지원하지 않습니다.	Текущий интерфейс захвата не поддерживает стеклянное наложение.	Le système de capture actuel ne prend pas en charge la superposition verre.	Die aktuelle Aufnahmeschnittstelle unterstützt kein Glas-Overlay.	La interfaz de captura actual no admite la superposición de vidrio.	A interface de captura atual não oferece sobreposição de vidro.	Geçerli yakalama arabirimi cam katmanı modunu desteklemiyor.
+功能受限，请更新至 Windows 10 2004 或更高版本。	部分功能受限，請更新至 Windows 10 2004 以上版本。	一部の機能は使用できません。Windows 10 2004 以降に更新してください。	일부 기능은 제한됩니다. Windows 10 2004 이상으로 업데이트하세요.	Часть функций недоступна. Обновите Windows до версии 10 2004 или новее.	Fonctions limitées. Passez à Windows 10 2004 ou à une version ultérieure.	Eingeschränkte Funktionen. Aktualisieren Sie auf Windows 10 2004 oder neuer.	Funciones limitadas. Actualiza a Windows 10 2004 o posterior.	Recursos limitados. Atualize para Windows 10 2004 ou posterior.	Özellikler kısıtlı. Windows 10 2004 veya daha yeni bir sürüme geçin.
+Windows 11，支持全部捕获功能。	Windows 11：支援所有擷取功能。	Windows 11：すべてのキャプチャ機能に対応します。	Windows 11: 모든 캡처 기능을 지원합니다.	Windows 11: доступны все функции захвата.	Windows 11 : toutes les fonctions de capture sont disponibles.	Windows 11: Alle Aufnahmefunktionen verfügbar.	Windows 11: todas las funciones de captura están disponibles.	Windows 11: todos os recursos de captura estão disponíveis.	Windows 11: Tüm yakalama özellikleri kullanılabilir.
+最高捕获帧率（Windows 11 24H2）	最高擷取影格率（Windows 11 24H2）	キャプチャの最大フレームレート（Windows 11 24H2）	최대 캡처 프레임 속도(Windows 11 24H2)	Предельная частота захвата (Windows 11 24H2)	Cadence maximale de capture (Windows 11 24H2)	Maximale Aufnahmebildrate (Windows 11 24H2)	Velocidad máxima de captura (Windows 11 24H2)	Taxa máxima de captura (Windows 11 24H2)	En yüksek yakalama kare hızı (Windows 11 24H2)
+全屏快捷键	全螢幕快速鍵	全画面ショートカット	전체 화면 단축키	Сочетание для полноэкранного режима	Raccourci de plein écran	Tastenkürzel für Vollbild	Atajo de pantalla completa	Atalho de tela cheia	Tam ekran kısayolu
+截屏快捷键	畫面擷取快速鍵	スクリーンショットのショートカット	스크린샷 단축키	Сочетание для снимка экрана	Raccourci de capture d’écran	Tastenkürzel für Bildschirmfoto	Atajo de captura de pantalla	Atalho de captura de tela	Ekran görüntüsü kısayolu
+暂停快捷键	暫停快速鍵	一時停止のショートカット	일시 정지 단축키	Сочетание для паузы	Raccourci de pause	Tastenkürzel für Pause	Atajo de pausa	Atalho de pausa	Duraklatma kısayolu
+捕获光标快捷键	擷取游標快速鍵	カーソルキャプチャのショートカット	커서 캡처 단축키	Сочетание для захвата курсора	Raccourci de capture du pointeur	Tastenkürzel für Zeigererfassung	Atajo de captura del cursor	Atalho de captura do cursor	İmleç yakalama kısayolu
+切换着色器快捷键	切換著色器快速鍵	シェーダー切替のショートカット	셰이더 전환 단축키	Сочетание для переключения шейдера	Raccourci de bascule du shader	Tastenkürzel zum Umschalten des Shaders	Atajo para alternar sombreador	Atalho para alternar shader	Gölgelendiriciyi değiştirme kısayolu
+显示/隐藏菜单快捷键	顯示／隱藏選單快速鍵	メニュー表示切替のショートカット	메뉴 표시 전환 단축키	Сочетание для показа меню	Raccourci pour afficher/masquer le menu	Tastenkürzel für Menüanzeige	Atajo para mostrar u ocultar el menú	Atalho para mostrar ou ocultar o menu	Menüyü gösterme/gizleme kısayolu
+当前系统不支持屏幕捕获，仅可使用文件输入。	目前系統不支援螢幕擷取，僅能使用檔案輸入。	このシステムは画面キャプチャに対応していません。ファイル入力のみ使用できます。	이 시스템에서는 화면 캡처를 지원하지 않아 파일 입력만 사용할 수 있습니다.	Эта система не поддерживает захват экрана. Можно открывать только файлы.	Ce système ne prend pas en charge la capture d’écran. Seule l’entrée fichier est disponible.	Dieses System unterstützt keine Bildschirmaufnahme. Nur Dateieingabe ist möglich.	Este sistema no admite la captura de pantalla. Solo se pueden abrir archivos.	Este sistema não oferece captura de tela. Só é possível abrir arquivos.	Bu sistem ekran yakalamayı desteklemiyor. Yalnızca dosya girişi kullanılabilir.
+无	無	なし	없음	Нет	Aucune	Keine	Ninguna	Nenhuma	Yok
+×0.5（双倍宽度）	×0.5（兩倍寬度）	×0.5（幅を 2 倍）	×0.5(가로 두 배)	×0.5 (двойная ширина)	×0.5 (largeur doublée)	×0.5 (doppelte Breite)	×0.5 (doble anchura)	×0.5 (largura dobrada)	×0.5 (iki kat genişlik)
+×2.0（双倍高度）	×2.0（兩倍高度）	×2.0（高さを 2 倍）	×2.0(세로 두 배)	×2.0 (двойная высота)	×2.0 (hauteur doublée)	×2.0 (doppelte Höhe)	×2.0 (doble altura)	×2.0 (altura dobrada)	×2.0 (iki kat yükseklik)
+自定义	自訂	カスタム	사용자 지정	Свой вариант	Personnalisé	Benutzerdefiniert	Personalizado	Personalizado	Özel
+拉伸	延展	引き伸ばす	늘이기	Растянуть	Étirer	Strecken	Estirar	Esticar	Esnet
+100%（垂直同步）	100%（垂直同步）	100%（垂直同期）	100%(수직 동기화)	100% (вертикальная синхронизация)	100 % (synchro verticale)	100 % (VSync)	100 % (sincronización vertical)	100% (sincronização vertical)	%100 (dikey eşitleme)
