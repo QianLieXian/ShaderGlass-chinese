@@ -106,10 +106,10 @@ def stage(lang, strings):
             localized = localized.replace("207,7,50,16", "300,7,52,16").replace("266,7,50,16", "360,7,52,16")
             localized = localized.replace("147,7,49,16", "240,7,49,16").replace("7,8,135,8", "7,8,220,16")
         if path.name == "BrowserWindow.cpp":
-            localized = localized.replace("WINDOW_WIDTH  = 450", "WINDOW_WIDTH  = 520")
-            localized = localized.replace("BUTTON_WIDTH  = 140", "BUTTON_WIDTH  = 170")
-            localized = localized.replace("STATIC_WIDTH  =  80", "STATIC_WIDTH  = 116").replace("STATIC_WIDTH  = 80", "STATIC_WIDTH  = 116")
-            localized = localized.replace("SEARCH_WIDTH  = 60", "SEARCH_WIDTH  = 88")
+            localized = localized.replace("WINDOW_WIDTH  = 450", "WINDOW_WIDTH  = 600")
+            localized = localized.replace("BUTTON_WIDTH  = 140", "BUTTON_WIDTH  = 180")
+            localized = localized.replace("STATIC_WIDTH  =  80", "STATIC_WIDTH  = 170").replace("STATIC_WIDTH  = 80", "STATIC_WIDTH  = 170")
+            localized = localized.replace("SEARCH_WIDTH  = 60", "SEARCH_WIDTH  = 124")
         if path.name == "ParamsWindow.cpp":
             # Preserve plugin parameter descriptions exactly rather than apply Chinese word substitution.
             localized = localized.replace("LocalizeShaderParam(", "(")

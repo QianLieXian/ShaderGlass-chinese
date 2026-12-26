@@ -87,12 +87,42 @@ jobs:
             test -s "${files[0]}"
           done
           test "$(find . -maxdepth 1 -name '*.exe' | wc -l)" -eq 10
-          sha256sum -- *.exe > SHA256SUMS.txt
           if gh release view "$SG_RELEASE" >/dev/null 2>&1; then
             echo "::error::Release already exists; refusing to overwrite assets."
             exit 1
           fi
           gh release create "$SG_RELEASE" --draft --target "$GITHUB_SHA" \
             --title 'ShaderGlass 1.3.2 · Windows 多语言独立版' \
-            --notes-file ../localization/release-notes.md -- *.exe SHA256SUMS.txt
+            --notes-file ../localization/release-notes.md
+          for file in *.exe; do
+            if ! gh release upload "$SG_RELEASE" "$file#$file"; then
+              # Some servers reject Unicode in the underlying filename. Keep
+              # the full native-language display label on GitHub in either case.
+              safe=$(cut -d- -f1-3 <<< "$file").exe
+              cp -- "$file" "$safe"
+              gh release upload "$SG_RELEASE" "$safe#$file"
+              rm -- "$safe"
+            fi
+          done
+          gh release view "$SG_RELEASE" --json assets > uploaded-assets.json
+          python3 <<'PYCODE'
+          import json
+          from hashlib import sha256
+          from pathlib import Path
+          assets = json.loads(Path("uploaded-assets.json").read_text())["assets"]
+          expected = {p.name for p in Path.cwd().glob("*.exe")}
+          assert len(assets) == 10 and {a["label"] for a in assets} == expected, assets
+          checksums = []
+          for asset in sorted(assets, key=lambda a: a["name"]):
+              label, name = asset["label"], asset["name"]
+              assert Path(name).name == name and name.endswith(".exe"), asset
+              assert name.split("-")[:3] == label.split("-")[:3], asset
+              payload = Path(label).read_bytes()
+              digest = sha256(payload).hexdigest()
+              assert asset["size"] == len(payload)
+              assert asset.get("digest", None) in (None, "", f"sha256:{digest}")
+              checksums.append(f"{digest}  {name}")
+          Path("SHA256SUMS.txt").write_text("\n".join(checksums) + "\n", encoding="utf-8")
+          PYCODE
+          gh release upload "$SG_RELEASE" SHA256SUMS.txt
           gh release edit "$SG_RELEASE" --draft=false --prerelease=false --latest=false
