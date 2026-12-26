@@ -76,6 +76,8 @@
 
 ### 截图
 
+![ShaderGlass 1.3.2 简体中文着色器库实测截图](images/shaderglass-1.3.2-cn.png)
+
 ShaderGlass 在 Windows 11 桌面上覆盖多个应用程序运行。
 
 ![screenshot](images/screen7.png)

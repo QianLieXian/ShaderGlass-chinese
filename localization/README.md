@@ -25,3 +25,22 @@
 2. 在源码根目录执行 `python -X utf8 localization/build_locale.py --check` 检查词表。每种语言使用独立的干净检出，例如 `python -X utf8 localization/build_locale.py --stage JP`，简体中文使用 `--stage CN`，不会改动原始中文文件。
 3. 执行 `msbuild ShaderGlass.sln /m /p:Configuration=Release /p:Platform=x64`。输出为 `x64/Release/ShaderGlass.exe`。
 4. 执行 `python -X utf8 localization/check_windows.py x64/Release/ShaderGlass.exe JP` 验证实际窗口的菜单、控件文本及适用的控件尺寸。Windows 10/11 支持范围与上游一致；不同显卡的捕获行为不属于语言测试。
+
+## 实测截图
+
+以下为从正式 Release 下载、校验 SHA-256 后，在 Windows 中打开着色器库的实际画面。每个链接打开原图。
+
+- [简体中文](../images/shaderglass-1.3.2-cn.png)
+- [繁體中文](../images/shaderglass-1.3.2-tw.png)
+- [日本語](../images/shaderglass-1.3.2-jp.png)
+- [한국어](../images/shaderglass-1.3.2-kr.png)
+- [Русский](../images/shaderglass-1.3.2-ru.png)
+- [Français](../images/shaderglass-1.3.2-fr.png)
+- [Deutsch](../images/shaderglass-1.3.2-de.png)
+- [Español](../images/shaderglass-1.3.2-es.png)
+- [Português (Brasil)](../images/shaderglass-1.3.2-br.png)
+- [Türkçe](../images/shaderglass-1.3.2-tr.png)
+
+![ShaderGlass 1.3.2 日本語版](../images/shaderglass-1.3.2-jp.png)
+
+[统一下载 ShaderGlass 1.3.2 多语言版](https://github.com/QianLieXian/ShaderGlass-chinese/releases/tag/v1.3.2-i18n.1)。GitHub 在下载时可能把语言名称中的非 ASCII 字符移除或转写，Release 页面仍显示原语言标签。校验 SHA256SUMS.txt 时请使用下载的实际文件名，不要先改名。
