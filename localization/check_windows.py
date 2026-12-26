@@ -1,6 +1,7 @@
 """Live menu and button checks for each built EXE on a Windows runner."""
 from __future__ import annotations
 import ctypes as c
+import os
 from ctypes import wintypes as w
 from pathlib import Path
 import re
@@ -120,6 +121,10 @@ with subprocess.Popen([str(exe), "-paused"], cwd=exe.parent) as process:
         # Rerun against the visible layout; Chinese executable itself is unchanged.
         if locale != "CN":
             require_labels(["搜索：", "清空", "添加收藏", "取消收藏", "参数", "像素大小"], controls(browser), True)
+        if folder := os.environ.get("SG_SCREENSHOT_DIR"):
+            from capture_windows import save_window
+            time.sleep(0.5)
+            save_window(browser, Path(folder) / f"shaderglass-{locale.lower()}.png")
         params = open_window("IDM_SHADER_PARAMETERS", "SHADERPARAMS", main, process)
         title = c.create_unicode_buffer(512)
         window_text(params, title, len(title))
